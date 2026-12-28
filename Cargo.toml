@@ -15,7 +15,7 @@ categories = ["command-line-utilities", "development-tools"]
 [dependencies]
 clap = { version = "4.6.10", features = ["derive"] }
 env_logger = "0.11.12"
-git2 = "0.21.0"
+git2 = "0.22.0"
 log = "0.4.35"
 serde = "1.0.229"
 serde_derive = "1.0.229"
